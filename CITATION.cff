@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use BW-SEMICONDUCTOR-CAPEX-PRISM, please cite this benchmark and preprint."
+title: "BW-SEMICONDUCTOR-CAPEX-PRISM: 34-Year Zero-Leakage Global Semiconductor Industrial Cycle, Tech Capex Boom-Bust, and AI Hardware Allocation Benchmark (1993-2025)"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "MIT"
+repository-code: "https://github.com/c1theo/BW-SEMICONDUCTOR-CAPEX-PRISM"
+url: "https://bespokeworks.ai"
+authors:
+  - family-names: "Aslam"
+    given-names: "Deen"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, UK"
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, UK"

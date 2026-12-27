@@ -1,0 +1,249 @@
+{
+  "benchmark": "BW-SEMICONDUCTOR-CAPEX-PRISM",
+  "authors": "Deen Aslam, Theo Coleman (BespokeWorks AI Ltd)",
+  "files": {
+    "FRED_IPG3344S.csv": {
+      "source": "FRED",
+      "series": "IPG3344S",
+      "bytes": 12219,
+      "rows": 659,
+      "first_row": "1972-01-01,0.0222",
+      "last_row": "2026-11-01,137.2035",
+      "sha256": "45d424074f3baeb9329652a43dd1bb24e28e15f78cbd1b797e80c3084686e935"
+    },
+    "FRED_NEWORDER.csv": {
+      "source": "FRED",
+      "series": "NEWORDER",
+      "bytes": 7132,
+      "rows": 418,
+      "first_row": "1992-02-01,33857",
+      "last_row": "2026-11-01,88016",
+      "sha256": "24cf8f67dc0b0929876208ddd2ad8f6917f9ffe38c99ff57b70a63add1d3ec64"
+    },
+    "FRED_DGORDER.csv": {
+      "source": "FRED",
+      "series": "DGORDER",
+      "bytes": 7549,
+      "rows": 418,
+      "first_row": "1992-02-01,114535",
+      "last_row": "2026-11-01,340567",
+      "sha256": "0aaea6dc8ebbd80c59772f7d336a243a23e752ec172d876615e028b5ad5ef6e1"
+    },
+    "FRED_INDPRO.csv": {
+      "source": "FRED",
+      "series": "INDPRO",
+      "bytes": 24462,
+      "rows": 1295,
+      "first_row": "1919-01-01,4.8115",
+      "last_row": "2026-11-01,102.2902",
+      "sha256": "18803ae0a322197e7b0f5a4514f665a2779170a7a3ecbb67182d286d0bfbeadc"
+    },
+    "FRED_CPIAUCSL.csv": {
+      "source": "FRED",
+      "series": "CPIAUCSL",
+      "bytes": 17801,
+      "rows": 959,
+      "first_row": "1947-01-01,21.480",
+      "last_row": "2026-11-01,337.196",
+      "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
+    },
+    "FRED_UNRATE.csv": {
+      "source": "FRED",
+      "series": "UNRATE",
+      "bytes": 14241,
+      "rows": 947,
+      "first_row": "1948-01-01,3.4",
+      "last_row": "2026-11-01,4.0",
+      "sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754"
+    },
+    "FRED_DRTSCILM.csv": {
+      "source": "FRED",
+      "series": "DRTSCILM",
+      "bytes": 2380,
+      "rows": 147,
+      "first_row": "1990-04-01,54.4",
+      "last_row": "2026-10-01,1.7",
+      "sha256": "16134e6cc6923b8fac3d02ecef12f8290fa7e6eed89e2a89e111656682b0d489"
+    },
+    "FRED_PI.csv": {
+      "source": "FRED",
+      "series": "PI",
+      "bytes": 14799,
+      "rows": 815,
+      "first_row": "1959-01-01,391.8",
+      "last_row": "2026-11-01,28017.8",
+      "sha256": "f6933d08a958bbb48bbbd7edf5ead4c195e70c3ccf11d9e9bb6431e925ed3013"
+    },
+    "FRED_NFCI.csv": {
+      "source": "FRED",
+      "series": "NFCI",
+      "bytes": 51730,
+      "rows": 2920,
+      "first_row": "1971-01-08,0.608",
+      "last_row": "2026-12-18,-0.438",
+      "sha256": "5984b72a9bb4998be3ce5184c9d2ecd239008e524fd0378cfb8d79e09e862b7a"
+    },
+    "FRED_BAA.csv": {
+      "source": "FRED",
+      "series": "BAA",
+      "bytes": 20901,
+      "rows": 1295,
+      "first_row": "1919-01-01,7.12",
+      "last_row": "2026-11-01,6.51",
+      "sha256": "fbc4eed17b66f32488122be12b3622a486f31300f9d55ea4a1269134a94fb5b6"
+    },
+    "FRED_AAA.csv": {
+      "source": "FRED",
+      "series": "AAA",
+      "bytes": 20822,
+      "rows": 1295,
+      "first_row": "1919-01-01,5.35",
+      "last_row": "2026-11-01,6.06",
+      "sha256": "0496eb93dd282998a7cea7bc83f143f99e74397703b6f774f7c6294190ef1dd4"
+    },
+    "FRED_GS10.csv": {
+      "source": "FRED",
+      "series": "GS10",
+      "bytes": 14238,
+      "rows": 884,
+      "first_row": "1953-04-01,2.83",
+      "last_row": "2026-11-01,4.97",
+      "sha256": "8c689104d326b3d239b5cfd4af2c6e6843aee6f8cb50d9476447a0adeaf8157a"
+    },
+    "FRED_GS2.csv": {
+      "source": "FRED",
+      "series": "GS2",
+      "bytes": 9774,
+      "rows": 606,
+      "first_row": "1976-06-01,7.06",
+      "last_row": "2026-11-01,4.68",
+      "sha256": "c95d89ea73d4d5f145cf8736f2366b112f31f1eae4e2340922fbfd5a08428a0e"
+    },
+    "FRED_TB3MS.csv": {
+      "source": "FRED",
+      "series": "TB3MS",
+      "bytes": 17897,
+      "rows": 1115,
+      "first_row": "1934-01-01,0.72",
+      "last_row": "2026-11-01,4.12",
+      "sha256": "276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91"
+    },
+    "FRED_FEDFUNDS.csv": {
+      "source": "FRED",
+      "series": "FEDFUNDS",
+      "bytes": 13991,
+      "rows": 869,
+      "first_row": "1954-07-01,0.80",
+      "last_row": "2026-11-01,3.88",
+      "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849"
+    },
+    "FRED_VIXCLS.csv": {
+      "source": "FRED",
+      "series": "VIXCLS",
+      "bytes": 162445,
+      "rows": 9647,
+      "first_row": "1990-01-02,17.24",
+      "last_row": "2026-12-23,15.68",
+      "sha256": "cf6bc2f85bd2bf7c72de47be5fd9f2a4086eebcb7ce49256d1fcb4707de0dd21"
+    },
+    "YAHOO_FSELX.csv": {
+      "source": "YahooFinance",
+      "ticker": "FSELX",
+      "bytes": 51766,
+      "rows": 488,
+      "first_row": "1985-07-01",
+      "last_row": "2026-02-01",
+      "sha256": "71b3af07d21a84873c729ffcb178fb6bb53a692192e276ab804b2145b0d71c34"
+    },
+    "YAHOO_FSPTX.csv": {
+      "source": "YahooFinance",
+      "ticker": "FSPTX",
+      "bytes": 52117,
+      "rows": 494,
+      "first_row": "1985-01-01",
+      "last_row": "2026-02-01",
+      "sha256": "50d2e8a05a3aac1efccfc85e5978eba9d0591d11d3fbab94e78b10976f5597f8"
+    },
+    "YAHOO_FSCSX.csv": {
+      "source": "YahooFinance",
+      "ticker": "FSCSX",
+      "bytes": 51735,
+      "rows": 488,
+      "first_row": "1985-07-01",
+      "last_row": "2026-02-01",
+      "sha256": "aa2a9a645e1010b26df5990cda96fa048cef0cd8124363d65c953034bac2a3ad"
+    },
+    "YAHOO_VFINX.csv": {
+      "source": "YahooFinance",
+      "ticker": "VFINX",
+      "bytes": 785811,
+      "rows": 9073,
+      "first_row": "1990-01-02",
+      "last_row": "2026-01-09",
+      "sha256": "09e0273beebdad041ef561ee7a536f75a1a18c6774a5da4491e68ecc436d64b5"
+    },
+    "YAHOO_VUSTX.csv": {
+      "source": "YahooFinance",
+      "ticker": "VUSTX",
+      "bytes": 791120,
+      "rows": 9073,
+      "first_row": "1990-01-02",
+      "last_row": "2026-01-09",
+      "sha256": "dbfacb09b51cd0ca1206132189f789a8310f3cf4036ed7a2dcb572f12e6d4578"
+    },
+    "YAHOO_VFISX.csv": {
+      "source": "YahooFinance",
+      "ticker": "VFISX",
+      "bytes": 741030,
+      "rows": 8612,
+      "first_row": "1991-10-28",
+      "last_row": "2026-01-09",
+      "sha256": "067a7376ef1701c9602cfa463638acaebd090eefe48cd59897ee2d6f17143689"
+    },
+    "YAHOO_SOXX.csv": {
+      "source": "YahooFinance",
+      "ticker": "SOXX",
+      "bytes": 33135,
+      "rows": 296,
+      "first_row": "2001-07-01",
+      "last_row": "2026-02-01",
+      "sha256": "e648d636d9d0f6d646a89436efaa66d819c1c1393e0d0330d0588f42f868c642"
+    },
+    "YAHOO_XLK.csv": {
+      "source": "YahooFinance",
+      "ticker": "XLK",
+      "bytes": 35508,
+      "rows": 327,
+      "first_row": "1998-12-01",
+      "last_row": "2026-02-01",
+      "sha256": "cd289448f30d72a1dde0849a3befb4b366b48ad5a93008465a26a0830b99a2e2"
+    },
+    "YAHOO_IGV.csv": {
+      "source": "YahooFinance",
+      "ticker": "IGV",
+      "bytes": 32945,
+      "rows": 296,
+      "first_row": "2001-07-01",
+      "last_row": "2026-02-01",
+      "sha256": "941625de632a2cc640405cfbd1df30eaa80be90fac2353cc0da5e8ba696598d9"
+    },
+    "YAHOO_TLT.csv": {
+      "source": "YahooFinance",
+      "ticker": "TLT",
+      "bytes": 546216,
+      "rows": 5901,
+      "first_row": "2002-07-30",
+      "last_row": "2026-01-09",
+      "sha256": "a298cefde47433fd83606c7a680c3767769bf2f477f2088d0ca46d5d7c72ac72"
+    },
+    "YAHOO_SHY.csv": {
+      "source": "YahooFinance",
+      "ticker": "SHY",
+      "bytes": 538470,
+      "rows": 5901,
+      "first_row": "2002-07-30",
+      "last_row": "2026-01-09",
+      "sha256": "bc6168338b98d9ce7155efe6577d17f5e105856bede52fd4b6372aa09ce47cf5"
+    }
+  }
+}
